@@ -19,8 +19,16 @@ int main() {
   //   }
 
   // rewritten as
+  // int c;
+  // while ((c = getchar()) != EOF) {
+  //   putchar(c);
+  // }
+  // use with breaks
   int c;
   while ((c = getchar()) != EOF) {
+    if (c == 'q') {
+      break;
+    }
     putchar(c);
   }
 }
